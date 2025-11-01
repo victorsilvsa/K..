@@ -3,7 +3,7 @@
  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>k..</title>
+  <title>Yellow Love Anniversary</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&amp;family=Dancing+Script:wght@400;700&amp;display=swap" rel="stylesheet">
   <script src="/_sdk/element_sdk.js"></script>
   <style>
@@ -31,54 +31,56 @@
     }
 
     /* Camada intermediária - brilhos azuis difusos */
-body::before {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background:
-    radial-gradient(circle at 15% 25%, rgba(80, 150, 255, 0.25) 0%, rgba(60, 130, 255, 0.15) 30%, transparent 60%),
-    radial-gradient(circle at 85% 75%, rgba(100, 180, 255, 0.20) 0%, rgba(80, 150, 255, 0.12) 25%, transparent 55%),
-    radial-gradient(circle at 45% 55%, rgba(120, 200, 255, 0.18) 0%, rgba(90, 160, 255, 0.10) 35%, transparent 65%),
-    radial-gradient(circle at 75% 25%, rgba(60, 130, 255, 0.22) 0%, rgba(40, 110, 255, 0.14) 28%, transparent 58%),
-    radial-gradient(circle at 25% 75%, rgba(140, 220, 255, 0.16) 0%, rgba(100, 180, 255, 0.08) 32%, transparent 62%);
-  animation: backgroundPulse 18s ease-in-out infinite alternate;
-  pointer-events: none;
-  z-index: 0;
-}
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(40, 80, 160, 0.12) 0%, rgba(30, 60, 120, 0.08) 35%, transparent 65%),
+        radial-gradient(circle at 88% 82%, rgba(50, 90, 180, 0.10) 0%, rgba(35, 70, 140, 0.06) 30%, transparent 60%),
+        radial-gradient(circle at 35% 65%, rgba(60, 100, 200, 0.09) 0%, rgba(40, 80, 160, 0.05) 40%, transparent 70%),
+        radial-gradient(circle at 78% 22%, rgba(30, 60, 120, 0.11) 0%, rgba(20, 50, 100, 0.07) 32%, transparent 62%),
+        radial-gradient(circle at 22% 78%, rgba(70, 110, 220, 0.08) 0%, rgba(50, 90, 180, 0.04) 38%, transparent 68%),
+        radial-gradient(circle at 65% 35%, rgba(45, 85, 170, 0.07) 0%, rgba(25, 55, 110, 0.03) 42%, transparent 72%),
+        radial-gradient(circle at 15% 55%, rgba(55, 95, 190, 0.06) 0%, rgba(35, 75, 150, 0.02) 45%, transparent 75%);
+      animation: backgroundPulse 22s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: 0;
+    }
 
-/* Camada superior - pontinhos e faíscas azuis */
-body::after {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background:
-    radial-gradient(5px 5px at 25px 35px, rgba(255, 255, 255, 1), rgba(80, 150, 255, 0.95) 25%, rgba(60, 130, 255, 0.7) 50%, transparent 75%),
-    radial-gradient(3px 3px at 65px 85px, rgba(240, 248, 255, 0.9), rgba(100, 180, 255, 0.6) 35%, transparent 70%),
-    radial-gradient(6px 6px at 115px 45px, rgba(255, 255, 255, 1), rgba(120, 200, 255, 0.9) 20%, rgba(80, 150, 255, 0.6) 45%, transparent 80%),
-    radial-gradient(2px 2px at 155px 95px, rgba(200, 230, 255, 0.8), rgba(80, 150, 255, 0.5) 40%, transparent 75%),
-    radial-gradient(7px 7px at 195px 25px, rgba(255, 255, 255, 0.95), rgba(60, 130, 255, 0.85) 30%, rgba(40, 110, 255, 0.5) 55%, transparent 85%),
-    radial-gradient(2px 2px at 235px 75px, rgba(180, 220, 255, 0.7), rgba(100, 180, 255, 0.4) 45%, transparent 80%),
-    radial-gradient(4px 4px at 275px 35px, rgba(255, 255, 255, 0.9), rgba(140, 220, 255, 0.8) 25%, rgba(80, 150, 255, 0.5) 50%, transparent 75%),
-    radial-gradient(3px 3px at 95px 135px, rgba(220, 240, 255, 0.8), rgba(60, 130, 255, 0.4) 40%, transparent 70%),
-    radial-gradient(8px 8px at 245px 115px, rgba(255, 255, 255, 1), rgba(100, 180, 255, 0.95) 15%, rgba(80, 150, 255, 0.7) 40%, rgba(60, 130, 255, 0.4) 65%, transparent 90%),
-    radial-gradient(3px 3px at 205px 165px, rgba(160, 200, 255, 0.6), rgba(80, 150, 255, 0.3) 50%, transparent 85%),
-    radial-gradient(5px 5px at 45px 165px, rgba(255, 255, 255, 0.85), rgba(120, 200, 255, 0.7) 30%, rgba(100, 180, 255, 0.4) 60%, transparent 80%),
-    radial-gradient(2px 2px at 285px 85px, rgba(190, 225, 255, 0.5), rgba(60, 130, 255, 0.3) 55%, transparent 90%);
-  background-repeat: repeat;
-  background-size: 350px 220px;
-  animation: sparkles 35s linear infinite;
-  pointer-events: none;
-  z-index: 1;
-}
-
-
-
+    /* Camada superior - pontinhos e faíscas azuis */
+    body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        radial-gradient(3px 3px at 28px 42px, rgba(180, 200, 255, 0.4), rgba(40, 80, 160, 0.3) 35%, transparent 80%),
+        radial-gradient(2px 2px at 72px 98px, rgba(160, 180, 240, 0.3), rgba(50, 90, 180, 0.2) 40%, transparent 75%),
+        radial-gradient(4px 4px at 128px 58px, rgba(200, 220, 255, 0.5), rgba(60, 100, 200, 0.4) 30%, rgba(40, 80, 160, 0.2) 55%, transparent 85%),
+        radial-gradient(1px 1px at 168px 108px, rgba(140, 160, 220, 0.25), rgba(30, 60, 120, 0.15) 50%, transparent 80%),
+        radial-gradient(5px 5px at 208px 38px, rgba(220, 240, 255, 0.6), rgba(70, 110, 220, 0.5) 25%, rgba(50, 90, 180, 0.3) 50%, rgba(30, 60, 120, 0.1) 70%, transparent 90%),
+        radial-gradient(1px 1px at 248px 88px, rgba(120, 140, 200, 0.2), rgba(40, 80, 160, 0.1) 60%, transparent 85%),
+        radial-gradient(3px 3px at 288px 48px, rgba(190, 210, 250, 0.4), rgba(80, 120, 240, 0.3) 35%, rgba(60, 100, 200, 0.15) 60%, transparent 80%),
+        radial-gradient(2px 2px at 108px 148px, rgba(170, 190, 230, 0.3), rgba(50, 90, 180, 0.15) 45%, transparent 75%),
+        radial-gradient(6px 6px at 258px 128px, rgba(240, 250, 255, 0.7), rgba(90, 130, 250, 0.6) 20%, rgba(70, 110, 220, 0.4) 45%, rgba(50, 90, 180, 0.2) 65%, rgba(30, 60, 120, 0.05) 80%, transparent 95%),
+        radial-gradient(2px 2px at 218px 178px, rgba(110, 130, 180, 0.2), rgba(40, 80, 160, 0.08) 55%, transparent 90%),
+        radial-gradient(4px 4px at 58px 178px, rgba(210, 230, 255, 0.5), rgba(100, 140, 240, 0.4) 25%, rgba(80, 120, 220, 0.2) 55%, rgba(60, 100, 200, 0.08) 75%, transparent 85%),
+        radial-gradient(1px 1px at 298px 98px, rgba(130, 150, 210, 0.15), rgba(50, 90, 180, 0.05) 65%, transparent 95%),
+        radial-gradient(3px 3px at 18px 128px, rgba(200, 220, 250, 0.35), rgba(70, 110, 220, 0.25) 40%, rgba(50, 90, 180, 0.1) 70%, transparent 85%),
+        radial-gradient(2px 2px at 318px 68px, rgba(150, 170, 220, 0.25), rgba(60, 100, 200, 0.12) 50%, transparent 80%),
+        radial-gradient(5px 5px at 148px 18px, rgba(230, 245, 255, 0.6), rgba(110, 150, 250, 0.5) 22%, rgba(90, 130, 230, 0.3) 48%, rgba(70, 110, 210, 0.15) 68%, rgba(50, 90, 180, 0.03) 85%, transparent 92%);
+      background-repeat: repeat;
+      background-size: 380px 240px;
+      animation: sparkles 42s linear infinite;
+      pointer-events: none;
+      z-index: 1;
+    }
 
     @keyframes backgroundPulse {
       0%, 100% { opacity: 0.7; transform: scale(1) rotate(0deg); }
@@ -471,48 +473,46 @@ body::after {
     };
 
     const messages = [
-      "It's you, it's always you 💙",
-      "If I'm being honest ✨",
-      "I don't know what I'd do 🥺",
-      "If you didn't exist 💙",
-      "I'd probably still be 🌟",
-      "Searching for someone like you 💙",
-      "But you're here ✨",
-      "And you're mine 💙",
-      "I can't believe it's true 🥺",
-      "Sometimes I pinch myself ✨",
-      "You love me and I love you 💙",
-      "And you're mine 🌟",
-      "It's you, it's always you 💙",
-      "Met a lot of people 🥺",
-      "But nobody feels like you ✨",
-      "So please don't break my heart 💙",
-      "Don't tear me apart 🌟",
-      "I know how it starts 💙",
-      "Trust me I've been broken before 🥺",
-      "Don't break me again ✨",
-      "I am delicate 💙",
-      "Please don't break my heart 🌟",
-      "Trust me I've been broken before 💙",
-      "I've been broken 🥺",
-      "Yeah I know how it feels ✨",
-      "To be open 💙",
-      "And then find out your love isn't real 🌟",
-      "I'm still hurting 💙",
-      "Yeah I'm hurting inside 🥺",
-      "I'm so scared to fall in love ✨",
-      "But I can't help it 💙",
-      "I can't help it 🌟",
-      "It's you, it's always you 💙",
-      "If I'm being honest 🥺",
-      "I don't know what I'd do ✨",
-      "If you didn't exist 💙",
-      "I'd probably still be 🌟",
-      "Searching for someone like you 💙",
-      "But you're here 🥺",
-      "And you're mine ✨",
-      "I can't believe it's true 💙",
-      "You're mine 🌟"
+      "Você é minha estrela mais brilhante ✨",
+      "Meu coração bate só por você 💙",
+      "Em seus olhos encontro meu lar 🏠",
+      "Você é minha paz em meio ao caos 🌟",
+      "Seu sorriso ilumina meus dias 😊",
+      "Com você, tudo faz sentido 💫",
+      "Você é meu sonho que se tornou real 💭",
+      "Minha alma reconheceu a sua 💙",
+      "Você é minha canção favorita 🎵",
+      "Meu amor por você é infinito ∞",
+      "Você é minha inspiração diária ✨",
+      "Meu coração é seu para sempre 💙",
+      "Você é minha felicidade completa 😍",
+      "Minha vida ganhou cor com você 🌈",
+      "Você é meu milagre pessoal 🙏",
+      "Meu amor, minha gatinha, meu tudo 💙",
+      "Você é minha razão de sorrir 😊",
+      "Meu coração escolheu você ✨",
+      "Você é minha história de amor 📖",
+      "Minha alma gêmea encontrada 💫",
+      "Você é meu para sempre 💙",
+      "Meu amor cresce a cada dia 🌱",
+      "Você é minha maior bênção 🙏",
+      "Meu coração é seu refúgio ✨",
+      "Você é minha definição de amor 💙",
+      "Minha vida é mais bela com você 🌸",
+      "Você é meu sonho realizado 💭",
+      "Meu amor por você é eterno ♾️",
+      "Você é minha luz na escuridão 💡",
+      "Meu coração sussurra seu nome 💙",
+      "Você é minha poesia viva 📝",
+      "Minha alma dança com a sua 💃",
+      "Você é meu amor verdadeiro ✨",
+      "Meu coração é seu jardim secreto 🌺",
+      "Você é minha melodia perfeita 🎶",
+      "Minha vida é completa com você 💙",
+      "Você é meu céu estrelado 🌌",
+      "Meu amor por você transcende tudo 🚀",
+      "Você é minha para a eternidade 💫",
+      "Meu coração te escolheu para sempre 💙"
     ];
 
     let isPlaying = false;
@@ -691,5 +691,5 @@ body::after {
       });
     }
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9977c0f3767ef1ce',t:'MTc2MTk2MTk1Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9977e41f5457cd97',t:'MTc2MTk2MzM5Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
